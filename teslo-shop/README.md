@@ -1,3 +1,14 @@
+TesloShop
+
+    Clonar el repositorio
+    Clonar el archivo .env.template y renombrarlo a .env
+    Ejecutar el comando npm install para instalar las dependencias
+    Verificar que el backend este corriendo en el puerto 3000
+    Ejecutar el comando npm run dev para iniciar el servidor de desarrollo
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
